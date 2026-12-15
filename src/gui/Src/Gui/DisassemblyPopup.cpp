@@ -1,4 +1,4 @@
-﻿#include "DisassemblyPopup.h"
+#include "DisassemblyPopup.h"
 #include <Utils/CachedFontMetrics.h>
 #include <Configuration.h>
 #include <StringUtil.h>

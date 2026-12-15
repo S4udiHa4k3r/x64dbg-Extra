@@ -1,4 +1,4 @@
-﻿#include "FavouriteTools.h"
+#include "FavouriteTools.h"
 #include "ui_FavouriteTools.h"
 #include "Bridge.h"
 #include "BrowseDialog.h"

@@ -1,4 +1,4 @@
-﻿#include "AttachDialog.h"
+#include "AttachDialog.h"
 #include "ui_AttachDialog.h"
 #include "StdIconSearchListView.h"
 #include "StdTable.h"

@@ -1,4 +1,4 @@
-﻿#include "ScriptView.h"
+#include "ScriptView.h"
 #include <QMessageBox>
 #include <QFileDialog>
 #include <QDesktopServices>

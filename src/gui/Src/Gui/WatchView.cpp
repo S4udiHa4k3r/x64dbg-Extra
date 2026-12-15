@@ -1,4 +1,4 @@
-﻿#include "Bridge.h"
+#include "Bridge.h"
 #include "WatchView.h"
 #include "CPUMultiDump.h"
 #include "WordEditDialog.h"

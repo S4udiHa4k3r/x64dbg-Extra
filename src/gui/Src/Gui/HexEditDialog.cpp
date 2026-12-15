@@ -1,4 +1,4 @@
-﻿#include <QTextCodec>
+#include <QTextCodec>
 #include <QCryptographicHash>
 #include "Configuration.h"
 #include "HexEditDialog.h"

@@ -1,4 +1,4 @@
-﻿#include "XrefBrowseDialog.h"
+#include "XrefBrowseDialog.h"
 #include "ui_XrefBrowseDialog.h"
 #include "StringUtil.h"
 #include "MiscUtil.h"

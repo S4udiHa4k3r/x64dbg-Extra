@@ -1,4 +1,4 @@
-﻿#include "ReleaseNotesDialog.h"
+#include "ReleaseNotesDialog.h"
 #include "ui_ReleaseNotesDialog.h"
 
 #include <QRegularExpression>

@@ -21,38 +21,38 @@ class QTimer;
 
 namespace ThemeEngine
 {
-enum Role
-{
-    Bg0, Bg, Bg1, Bg2, Bg3, Border, Dim, Fg, Bright,
-    Blue, Purple, Pink, Orange, Green, Yellow, Red,
-    RoleCount
-};
-
-struct Palette
-{
-    QColor colors[RoleCount];
-    QColor & operator[](int role)
+    enum Role
     {
-        return colors[role];
-    }
-    const QColor & operator[](int role) const
-    {
-        return colors[role];
-    }
-};
+        Bg0, Bg, Bg1, Bg2, Bg3, Border, Dim, Fg, Bright,
+        Blue, Purple, Pink, Orange, Green, Yellow, Red,
+        RoleCount
+    };
 
-QString roleKey(int role);    // "bg0", "blue", ...
-QString roleLabel(int role);  // human readable (Arabic + English)
-QVector<QPair<QString, Palette>> presets();
-Palette fromImage(const QImage & image);
-// Color the Dark theme uses for a style.ini key, recolored for the palette.
-QColor mappedColor(const Palette & palette, const QString & key);
-bool generateTheme(const QString & name, const Palette & palette, QString* error);
-bool loadSavedPalette(const QString & name, Palette & palette);
-QString themesDirectory();
-QStringList installedThemes(); // includes "Default"
-// Preview colors of an installed theme: background, text, mnemonic, call, register, value, cip
-QVector<QColor> themeSwatch(const QString & name);
+    struct Palette
+    {
+        QColor colors[RoleCount];
+        QColor & operator[](int role)
+        {
+            return colors[role];
+        }
+        const QColor & operator[](int role) const
+        {
+            return colors[role];
+        }
+    };
+
+    QString roleKey(int role);    // "bg0", "blue", ...
+    QString roleLabel(int role);  // human readable (Arabic + English)
+    QVector<QPair<QString, Palette>> presets();
+    Palette fromImage(const QImage & image);
+    // Color the Dark theme uses for a style.ini key, recolored for the palette.
+    QColor mappedColor(const Palette & palette, const QString & key);
+    bool generateTheme(const QString & name, const Palette & palette, QString* error);
+    bool loadSavedPalette(const QString & name, Palette & palette);
+    QString themesDirectory();
+    QStringList installedThemes(); // includes "Default"
+    // Preview colors of an installed theme: background, text, mnemonic, call, register, value, cip
+    QVector<QColor> themeSwatch(const QString & name);
 }
 
 class ThemePreview : public QWidget
@@ -98,7 +98,8 @@ private:
     QLabel* mStatus = nullptr;
 };
 
-class ThemeSwitcherDialog : public QDialog
+class ThemeSwitcherDialog :
+    public QDialog
 {
     Q_OBJECT
 

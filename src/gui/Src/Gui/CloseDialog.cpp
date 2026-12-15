@@ -1,4 +1,4 @@
-﻿#include "CloseDialog.h"
+#include "CloseDialog.h"
 #include "ui_CloseDialog.h"
 #include "MiscUtil.h"
 #include <QCloseEvent>

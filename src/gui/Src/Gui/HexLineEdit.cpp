@@ -1,4 +1,4 @@
-﻿#include <QTextCodec>
+#include <QTextCodec>
 #include "Configuration.h"
 #include "HexLineEdit.h"
 #include "ui_HexLineEdit.h"

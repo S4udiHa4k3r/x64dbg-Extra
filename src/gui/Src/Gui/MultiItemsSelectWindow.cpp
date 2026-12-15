@@ -1,4 +1,4 @@
-﻿#include "MultiItemsSelectWindow.h"
+#include "MultiItemsSelectWindow.h"
 
 #define QTC_ASSERT(cond, action) if (cond) {} else { action; } do {} while (0)
 

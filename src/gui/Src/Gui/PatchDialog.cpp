@@ -1,4 +1,4 @@
-﻿#include "PatchDialog.h"
+#include "PatchDialog.h"
 #include "ui_PatchDialog.h"
 #include <QMessageBox>
 #include <QIcon>

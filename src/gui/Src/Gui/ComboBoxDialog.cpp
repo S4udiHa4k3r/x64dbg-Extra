@@ -1,4 +1,4 @@
-﻿#include "ComboBoxDialog.h"
+#include "ComboBoxDialog.h"
 #include "ui_ComboBoxDialog.h"
 #include <QLineEdit>
 #include <QStringListModel>

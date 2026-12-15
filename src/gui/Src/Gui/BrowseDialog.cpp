@@ -1,4 +1,4 @@
-﻿#include "BrowseDialog.h"
+#include "BrowseDialog.h"
 #include "ui_BrowseDialog.h"
 #include "MiscUtil.h"
 #include <QFileSystemModel>

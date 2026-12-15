@@ -1,4 +1,4 @@
-﻿#include <QListWidget>
+#include <QListWidget>
 #include "MiscUtil.h"
 #include "CPUWidget.h"
 #include "CPUDisassembly.h"

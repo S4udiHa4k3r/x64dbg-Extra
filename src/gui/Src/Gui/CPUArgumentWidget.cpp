@@ -1,4 +1,4 @@
-﻿#include "CPUArgumentWidget.h"
+#include "CPUArgumentWidget.h"
 #include "ui_CPUArgumentWidget.h"
 #include "Configuration.h"
 #include "Bridge.h"

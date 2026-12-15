@@ -1,4 +1,4 @@
-﻿// Qt includes
+// Qt includes
 #include "TabBar.h"
 #include "TabWidget.h"
 #include <QMoveEvent>

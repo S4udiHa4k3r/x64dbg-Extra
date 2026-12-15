@@ -1,4 +1,4 @@
-﻿#include "SettingsDialog.h"
+#include "SettingsDialog.h"
 #include "ui_SettingsDialog.h"
 #include <QMessageBox>
 #include "Bridge.h"

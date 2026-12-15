@@ -1,4 +1,4 @@
-﻿#include "SystemBreakpointScriptDialog.h"
+#include "SystemBreakpointScriptDialog.h"
 #include "ui_SystemBreakpointScriptDialog.h"
 #include "Bridge.h"
 #include "Configuration.h"

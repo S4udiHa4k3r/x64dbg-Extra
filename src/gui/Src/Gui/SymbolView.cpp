@@ -1,4 +1,4 @@
-﻿#include "SymbolView.h"
+#include "SymbolView.h"
 #include "ui_SymbolView.h"
 #include <QMessageBox>
 #include "Configuration.h"

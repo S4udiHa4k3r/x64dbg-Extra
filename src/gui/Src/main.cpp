@@ -1,4 +1,4 @@
-﻿#include "main.h"
+#include "main.h"
 #include "zydis_wrapper.h"
 #include "MainWindow.h"
 #include "Configuration.h"

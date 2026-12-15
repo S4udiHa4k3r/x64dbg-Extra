@@ -1,4 +1,4 @@
-﻿#include "TypeWidget.h"
+#include "TypeWidget.h"
 #include "Configuration.h"
 #include "RichTextItemDelegate.h"
 #include "StringUtil.h"

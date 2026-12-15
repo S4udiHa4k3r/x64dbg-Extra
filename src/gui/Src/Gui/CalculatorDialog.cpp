@@ -1,4 +1,4 @@
-﻿#include "CalculatorDialog.h"
+#include "CalculatorDialog.h"
 #include "ui_CalculatorDialog.h"
 #include "ValidateExpressionThread.h"
 

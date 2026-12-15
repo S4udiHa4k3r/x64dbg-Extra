@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 
 #include <QString>
 
@@ -9,14 +9,14 @@
 // src/gui/Translations/xlang_*.json by src/gui/Translations/generate_xlang.py).
 namespace XLang
 {
-bool isArabic();
-// "rtl" or "ltr", for HTML dir attributes.
-QString dir();
-// Pick one of two texts written in place.
-QString pick(const QString & english, const QString & arabic);
-// In English mode, turn right-to-left HTML (dir="rtl", direction: rtl, text-align: right)
-// into left-to-right. Arabic mode returns the HTML unchanged.
-QString fixDirection(const QString & html);
+    bool isArabic();
+    // "rtl" or "ltr", for HTML dir attributes.
+    QString dir();
+    // Pick one of two texts written in place.
+    QString pick(const QString & english, const QString & arabic);
+    // In English mode, turn right-to-left HTML (dir="rtl", direction: rtl, text-align: right)
+    // into left-to-right. Arabic mode returns the HTML unchanged.
+    QString fixDirection(const QString & html);
 }
 
 // Translate a text of the x64dbg Extra features into the interface language.

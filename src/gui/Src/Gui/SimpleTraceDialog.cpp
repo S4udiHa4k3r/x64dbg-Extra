@@ -1,4 +1,4 @@
-﻿#include "SimpleTraceDialog.h"
+#include "SimpleTraceDialog.h"
 #include "ui_SimpleTraceDialog.h"
 #include "Bridge.h"
 #include <QMessageBox>

@@ -1,4 +1,4 @@
-﻿#include "CPUSideBar.h"
+#include "CPUSideBar.h"
 #include "Configuration.h"
 #include "Breakpoints.h"
 #include "CPUDisassembly.h"

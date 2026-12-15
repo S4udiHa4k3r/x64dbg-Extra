@@ -1,4 +1,4 @@
-﻿#include "DisassemblerGraphView.h"
+#include "DisassemblerGraphView.h"
 #include "MenuBuilder.h"
 #include "CachedFontMetrics.h"
 #include "QZydis.h"

@@ -1,4 +1,4 @@
-﻿#include "MessagesBreakpoints.h"
+#include "MessagesBreakpoints.h"
 #include "ui_MessagesBreakpoints.h"
 
 MessagesBreakpoints::MessagesBreakpoints(MsgBreakpointData pbpData, QWidget* parent) :

@@ -1,4 +1,4 @@
-﻿#include "DebugStatusLabel.h"
+#include "DebugStatusLabel.h"
 #include <QAccessible>
 #include <QTextDocument>
 #include <QStyle>

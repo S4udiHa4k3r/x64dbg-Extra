@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 
 // Companion character for x64dbg Extra (S4udiRoot).
 // Walks left and right along the bottom of the main window, sits down when

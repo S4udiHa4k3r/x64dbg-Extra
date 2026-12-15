@@ -1,4 +1,4 @@
-﻿#include "CPUMultiDump.h"
+#include "CPUMultiDump.h"
 #include "CPUDump.h"
 #include "CPUDisassembly.h"
 #include "WatchView.h"

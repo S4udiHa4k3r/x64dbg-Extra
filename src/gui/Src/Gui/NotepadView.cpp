@@ -1,4 +1,4 @@
-﻿#include "NotepadView.h"
+#include "NotepadView.h"
 #include "Configuration.h"
 #include "Bridge.h"
 #include <QMessageBox>

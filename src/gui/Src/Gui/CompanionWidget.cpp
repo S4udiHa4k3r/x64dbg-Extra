@@ -1,4 +1,4 @@
-﻿// Companion character for x64dbg Extra (S4udiRoot).
+// Companion character for x64dbg Extra (S4udiRoot).
 
 #include "CompanionWidget.h"
 #include "XLang.h"
@@ -38,16 +38,16 @@ using namespace GuideTheme;
 
 namespace
 {
-const int kSpriteHeight = 118;   // logical pixels
-const int kHeadroom = 26;        // room above her head for "z z z"
-const int kFrameMs = 33;
+    const int kSpriteHeight = 118;   // logical pixels
+    const int kHeadroom = 26;        // room above her head for "z z z"
+    const int kFrameMs = 33;
 
-CompanionWidget* sInstance = nullptr;
+    CompanionWidget* sInstance = nullptr;
 
-int randomBetween(int low, int high)
-{
-    return QRandomGenerator::global()->bounded(low, high + 1);
-}
+    int randomBetween(int low, int high)
+    {
+        return QRandomGenerator::global()->bounded(low, high + 1);
+    }
 }
 
 // ---------------------------------------------------------------------------
@@ -1445,5 +1445,5 @@ void CompanionWidget::logLine(const QString & text)
     match = exitCode.match(text);
     if(match.hasMatch())
         queueReaction(xtr(QStringLiteral("البرنامج <b>انتهى</b>. كود الخروج: <span dir=\"ltr\">%1</span><br>"
-                                     "تبي تعيده؟ <b>Ctrl+F2</b> يعيد التشغيل من البداية.")).arg(match.captured(1).toHtmlEscaped()), 2, Mood::Goodbye);
+                                         "تبي تعيده؟ <b>Ctrl+F2</b> يعيد التشغيل من البداية.")).arg(match.captured(1).toHtmlEscaped()), 2, Mood::Goodbye);
 }

@@ -1,4 +1,4 @@
-﻿#include "ShortcutsDialog.h"
+#include "ShortcutsDialog.h"
 #include "ui_ShortcutsDialog.h"
 
 #include <QMessageBox>

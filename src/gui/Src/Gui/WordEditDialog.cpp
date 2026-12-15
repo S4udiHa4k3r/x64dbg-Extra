@@ -1,4 +1,4 @@
-﻿#include "WordEditDialog.h"
+#include "WordEditDialog.h"
 #include "ui_WordEditDialog.h"
 #include "ValidateExpressionThread.h"
 #include "StringUtil.h"

@@ -1,4 +1,4 @@
-﻿#include "CallStackView.h"
+#include "CallStackView.h"
 #include "CommonActions.h"
 #include "Bridge.h"
 #include "DisassemblyPopup.h"

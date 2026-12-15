@@ -1,4 +1,4 @@
-﻿#include "CodepageSelectionDialog.h"
+#include "CodepageSelectionDialog.h"
 #include "ui_CodepageSelectionDialog.h"
 #include "Bridge.h"
 #include <QTextCodec>

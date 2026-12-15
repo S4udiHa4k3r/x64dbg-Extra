@@ -1,4 +1,4 @@
-﻿#include "EditFloatRegister.h"
+#include "EditFloatRegister.h"
 #include "ui_EditFloatRegister.h"
 #include "Bridge.h"
 #include "StringUtil.h"
