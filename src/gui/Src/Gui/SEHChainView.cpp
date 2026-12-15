@@ -1,4 +1,4 @@
-﻿#include "SEHChainView.h"
+#include "SEHChainView.h"
 #include "Bridge.h"
 
 SEHChainView::SEHChainView(StdTable* parent) : StdTable(parent)

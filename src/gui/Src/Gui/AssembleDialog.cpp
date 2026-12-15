@@ -1,4 +1,4 @@
-﻿#include "AssembleDialog.h"
+#include "AssembleDialog.h"
 #include "ui_AssembleDialog.h"
 #include "ValidateExpressionThread.h"
 #include <QMessageBox>

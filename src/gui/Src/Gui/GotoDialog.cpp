@@ -1,4 +1,4 @@
-﻿#include "GotoDialog.h"
+#include "GotoDialog.h"
 #include "ValidateExpressionThread.h"
 #include "ui_GotoDialog.h"
 #include "StringUtil.h"

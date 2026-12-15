@@ -1,4 +1,4 @@
-﻿#include "ThreadView.h"
+#include "ThreadView.h"
 #include "Configuration.h"
 #include "Bridge.h"
 #include "StringUtil.h"

@@ -1,4 +1,4 @@
-﻿// Qt includes
+// Qt includes
 #include <QApplication>
 #include <QMouseEvent>
 #include <QImage>

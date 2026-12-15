@@ -1,4 +1,4 @@
-﻿#include "RichTextItemDelegate.h"
+#include "RichTextItemDelegate.h"
 
 #include <QTextDocument>
 #include <QPainter>

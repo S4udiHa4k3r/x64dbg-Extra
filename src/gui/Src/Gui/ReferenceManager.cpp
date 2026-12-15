@@ -1,4 +1,4 @@
-﻿#include "ReferenceManager.h"
+#include "ReferenceManager.h"
 #include "Bridge.h"
 
 ReferenceManager::ReferenceManager(QWidget* parent) : QTabWidget(parent)

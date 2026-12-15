@@ -1,4 +1,4 @@
-﻿#include "CPUStack.h"
+#include "CPUStack.h"
 #include "CPUDump.h"
 #include <QClipboard>
 #include "Configuration.h"

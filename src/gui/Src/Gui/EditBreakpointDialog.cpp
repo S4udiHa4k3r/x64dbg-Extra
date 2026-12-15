@@ -1,4 +1,4 @@
-﻿#include "EditBreakpointDialog.h"
+#include "EditBreakpointDialog.h"
 #include "ui_EditBreakpointDialog.h"
 #include "StringUtil.h"
 #include "MiscUtil.h"

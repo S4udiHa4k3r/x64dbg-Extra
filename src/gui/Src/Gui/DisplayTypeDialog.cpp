@@ -1,4 +1,4 @@
-﻿#include "DisplayTypeDialog.h"
+#include "DisplayTypeDialog.h"
 #include "ui_DisplayTypeDialog.h"
 #include "StringUtil.h"
 #include "MiscUtil.h"

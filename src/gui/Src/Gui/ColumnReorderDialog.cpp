@@ -1,4 +1,4 @@
-﻿#include "ColumnReorderDialog.h"
+#include "ColumnReorderDialog.h"
 #include "ui_ColumnReorderDialog.h"
 #include <BasicView/AbstractTableView.h>
 #include <QMessageBox>

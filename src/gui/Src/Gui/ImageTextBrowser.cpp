@@ -1,4 +1,4 @@
-﻿#include "ImageTextBrowser.h"
+#include "ImageTextBrowser.h"
 
 #include <QScrollBar>
 #include <QStyle>

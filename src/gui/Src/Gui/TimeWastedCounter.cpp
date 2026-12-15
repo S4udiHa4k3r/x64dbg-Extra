@@ -1,4 +1,4 @@
-﻿#include "TimeWastedCounter.h"
+#include "TimeWastedCounter.h"
 #include "Bridge.h"
 #include <QLabel>
 

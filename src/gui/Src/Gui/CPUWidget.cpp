@@ -1,4 +1,4 @@
-﻿#include "CPUWidget.h"
+#include "CPUWidget.h"
 #include "ui_CPUWidget.h"
 #include <QDesktopWidget>
 #include <QTabWidget>

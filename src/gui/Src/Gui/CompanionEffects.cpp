@@ -1,4 +1,4 @@
-﻿// Visual effects for the companion character (x64dbg Extra, S4udiRoot).
+// Visual effects for the companion character (x64dbg Extra, S4udiRoot).
 
 #include "CompanionEffects.h"
 
@@ -13,57 +13,57 @@
 
 namespace
 {
-const double kPi = 3.14159265358979;
+    const double kPi = 3.14159265358979;
 
-double randomReal(double low, double high)
-{
-    return low + QRandomGenerator::global()->generateDouble() * (high - low);
-}
-
-QPainterPath heartPath(double size)
-{
-    // centered on (0, 0), about size x size
-    const double s = size / 2.0;
-    QPainterPath path;
-    path.moveTo(0, s * 0.9);
-    path.cubicTo(-s * 1.4, -s * 0.1, -s * 0.7, -s * 1.2, 0, -s * 0.45);
-    path.cubicTo(s * 0.7, -s * 1.2, s * 1.4, -s * 0.1, 0, s * 0.9);
-    return path;
-}
-
-QPainterPath starPath(double size, int points = 5, double inner = 0.45)
-{
-    QPainterPath path;
-    const double outerRadius = size / 2.0;
-    for(int i = 0; i < points * 2; i++)
+    double randomReal(double low, double high)
     {
-        const double radius = (i % 2) ? outerRadius * inner : outerRadius;
-        const double angle = -kPi / 2 + i * kPi / points;
-        const QPointF point(std::cos(angle) * radius, std::sin(angle) * radius);
-        if(i == 0)
-            path.moveTo(point);
-        else
-            path.lineTo(point);
+        return low + QRandomGenerator::global()->generateDouble() * (high - low);
     }
-    path.closeSubpath();
-    return path;
-}
 
-QPainterPath dropPath(double size)
-{
-    const double s = size / 2.0;
-    QPainterPath path;
-    path.moveTo(0, -s * 1.2);
-    path.cubicTo(s * 0.9, -s * 0.1, s * 0.9, s, 0, s);
-    path.cubicTo(-s * 0.9, s, -s * 0.9, -s * 0.1, 0, -s * 1.2);
-    return path;
-}
+    QPainterPath heartPath(double size)
+    {
+        // centered on (0, 0), about size x size
+        const double s = size / 2.0;
+        QPainterPath path;
+        path.moveTo(0, s * 0.9);
+        path.cubicTo(-s * 1.4, -s * 0.1, -s * 0.7, -s * 1.2, 0, -s * 0.45);
+        path.cubicTo(s * 0.7, -s * 1.2, s * 1.4, -s * 0.1, 0, s * 0.9);
+        return path;
+    }
 
-QColor withAlpha(QColor color, double alpha)
-{
-    color.setAlphaF(std::max(0.0, std::min(1.0, alpha)) * color.alphaF());
-    return color;
-}
+    QPainterPath starPath(double size, int points = 5, double inner = 0.45)
+    {
+        QPainterPath path;
+        const double outerRadius = size / 2.0;
+        for(int i = 0; i < points * 2; i++)
+        {
+            const double radius = (i % 2) ? outerRadius * inner : outerRadius;
+            const double angle = -kPi / 2 + i * kPi / points;
+            const QPointF point(std::cos(angle) * radius, std::sin(angle) * radius);
+            if(i == 0)
+                path.moveTo(point);
+            else
+                path.lineTo(point);
+        }
+        path.closeSubpath();
+        return path;
+    }
+
+    QPainterPath dropPath(double size)
+    {
+        const double s = size / 2.0;
+        QPainterPath path;
+        path.moveTo(0, -s * 1.2);
+        path.cubicTo(s * 0.9, -s * 0.1, s * 0.9, s, 0, s);
+        path.cubicTo(-s * 0.9, s, -s * 0.9, -s * 0.1, 0, -s * 1.2);
+        return path;
+    }
+
+    QColor withAlpha(QColor color, double alpha)
+    {
+        color.setAlphaF(std::max(0.0, std::min(1.0, alpha)) * color.alphaF());
+        return color;
+    }
 }
 
 CompanionEffects::CompanionEffects(QWidget* window)

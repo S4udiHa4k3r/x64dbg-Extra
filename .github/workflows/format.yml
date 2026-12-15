@@ -19,6 +19,10 @@ jobs:
       - name: Run Formatter
         run: .github/format/AStyleHelper.exe Silent || true
 
+      - name: Skip Vendored Sources
+        # Third-party libraries (submodules in upstream x64dbg) are kept as-is
+        run: git checkout -- src/third_party src/dbg/btparser
+
       - name: Check for Changes
         id: check_changes
         run: |

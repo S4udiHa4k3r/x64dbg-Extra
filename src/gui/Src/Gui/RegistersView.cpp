@@ -1,4 +1,4 @@
-﻿#include <QMessageBox>
+#include <QMessageBox>
 #include <QToolTip>
 #include <QMouseEvent>
 #include <QContextMenuEvent>

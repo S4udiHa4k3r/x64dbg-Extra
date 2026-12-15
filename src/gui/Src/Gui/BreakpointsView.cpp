@@ -1,4 +1,4 @@
-﻿#include <QClipboard>
+#include <QClipboard>
 #include <QRegularExpression>
 #include "BreakpointsView.h"
 #include "EditBreakpointDialog.h"

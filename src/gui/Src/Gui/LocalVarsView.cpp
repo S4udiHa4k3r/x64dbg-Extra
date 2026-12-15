@@ -1,4 +1,4 @@
-﻿#include "LocalVarsView.h"
+#include "LocalVarsView.h"
 #include "zydis_wrapper.h"
 #include "CPUMultiDump.h"
 #include "MiscUtil.h"

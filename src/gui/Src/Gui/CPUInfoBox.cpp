@@ -1,4 +1,4 @@
-﻿#include "CPUInfoBox.h"
+#include "CPUInfoBox.h"
 #include "Configuration.h"
 #include "WordEditDialog.h"
 #include "XrefBrowseDialog.h"

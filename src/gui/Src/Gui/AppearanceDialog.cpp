@@ -1,4 +1,4 @@
-﻿#include "AppearanceDialog.h"
+#include "AppearanceDialog.h"
 #include "ui_AppearanceDialog.h"
 #include <QColorDialog>
 #include <QFontDialog>

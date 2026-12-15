@@ -1,4 +1,4 @@
-﻿#include "NotesManager.h"
+#include "NotesManager.h"
 #include "Bridge.h"
 
 NotesManager::NotesManager(QWidget* parent) : QTabWidget(parent)

@@ -1,4 +1,4 @@
-﻿#include "LogStatusLabel.h"
+#include "LogStatusLabel.h"
 #include "LogView.h"
 #include <QTextDocument>
 #include <QTextDocumentFragment>

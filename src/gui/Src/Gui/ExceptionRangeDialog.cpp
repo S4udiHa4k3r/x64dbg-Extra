@@ -1,4 +1,4 @@
-﻿#include "ExceptionRangeDialog.h"
+#include "ExceptionRangeDialog.h"
 #include "ui_ExceptionRangeDialog.h"
 
 ExceptionRangeDialog::ExceptionRangeDialog(QWidget* parent) :

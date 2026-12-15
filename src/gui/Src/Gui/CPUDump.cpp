@@ -1,4 +1,4 @@
-﻿#include "CPUDump.h"
+#include "CPUDump.h"
 #include <QMessageBox>
 #include <QClipboard>
 #include <QFileDialog>

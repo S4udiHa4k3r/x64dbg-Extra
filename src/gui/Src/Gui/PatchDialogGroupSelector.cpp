@@ -1,4 +1,4 @@
-﻿#include "PatchDialogGroupSelector.h"
+#include "PatchDialogGroupSelector.h"
 #include "ui_PatchDialogGroupSelector.h"
 
 PatchDialogGroupSelector::PatchDialogGroupSelector(QWidget* parent) :

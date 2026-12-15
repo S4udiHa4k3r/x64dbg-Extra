@@ -1,4 +1,4 @@
-﻿#include "SourceViewerManager.h"
+#include "SourceViewerManager.h"
 #include "Bridge.h"
 #include <QFileInfo>
 #include <QDir>

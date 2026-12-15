@@ -1,4 +1,4 @@
-﻿#include "SourceView.h"
+#include "SourceView.h"
 #include <QFileDialog>
 #include <QDesktopServices>
 #include <QProcess>

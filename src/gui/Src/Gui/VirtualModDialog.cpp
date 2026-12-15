@@ -1,4 +1,4 @@
-﻿#include "VirtualModDialog.h"
+#include "VirtualModDialog.h"
 #include "ui_VirtualModDialog.h"
 #include "StringUtil.h"
 

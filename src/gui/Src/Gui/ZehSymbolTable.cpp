@@ -1,4 +1,4 @@
-﻿#include "ZehSymbolTable.h"
+#include "ZehSymbolTable.h"
 #include "Bridge.h"
 #include "RichTextPainter.h"
 

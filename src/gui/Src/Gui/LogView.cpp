@@ -1,4 +1,4 @@
-﻿#include "LogView.h"
+#include "LogView.h"
 #include "Configuration.h"
 #include "Bridge.h"
 

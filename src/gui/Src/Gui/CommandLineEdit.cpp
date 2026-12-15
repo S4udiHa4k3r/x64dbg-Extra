@@ -1,4 +1,4 @@
-﻿#include "CommandLineEdit.h"
+#include "CommandLineEdit.h"
 #include "Bridge.h"
 #include "Configuration.h"
 

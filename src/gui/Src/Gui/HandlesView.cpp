@@ -1,4 +1,4 @@
-﻿#include <Windows.h>
+#include <Windows.h>
 #include <QtWin>
 #include "HandlesView.h"
 #include "Bridge.h"

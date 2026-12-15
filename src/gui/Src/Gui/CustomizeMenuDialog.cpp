@@ -1,4 +1,4 @@
-﻿#include "CustomizeMenuDialog.h"
+#include "CustomizeMenuDialog.h"
 #include "ui_CustomizeMenuDialog.h"
 #include "MenuBuilder.h"
 #include "Configuration.h"
