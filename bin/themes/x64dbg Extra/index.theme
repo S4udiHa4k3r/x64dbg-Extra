@@ -1,0 +1,9 @@
+[Icon Theme]
+Name=x64dbg Extra
+Comment=x64dbg Extra icon theme (S4udiRoot)
+Directories=icons
+Inherits=Default
+
+[icons]
+Size=16
+Type=Scalable

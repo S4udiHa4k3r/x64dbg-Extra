@@ -1,0 +1,9 @@
+[Icon Theme]
+Name=Pure Black
+Comment=Pure Black icon theme (S4udiRoot)
+Directories=icons
+Inherits=Default
+
+[icons]
+Size=16
+Type=Scalable

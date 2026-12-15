@@ -1,0 +1,9 @@
+[Icon Theme]
+Name=Pink Neon
+Comment=Pink Neon icon theme (S4udiRoot)
+Directories=icons
+Inherits=Default
+
+[icons]
+Size=16
+Type=Scalable

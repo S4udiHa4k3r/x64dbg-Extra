@@ -1,0 +1,9 @@
+[Icon Theme]
+Name=High Contrast
+Comment=High Contrast icon theme (S4udiRoot)
+Directories=icons
+Inherits=Default
+
+[icons]
+Size=16
+Type=Scalable

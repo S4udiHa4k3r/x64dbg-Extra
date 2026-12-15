@@ -1,0 +1,9 @@
+[Icon Theme]
+Name=Crimson Forensics
+Comment=Crimson Forensics icon theme (S4udiRoot)
+Directories=icons
+Inherits=Default
+
+[icons]
+Size=16
+Type=Scalable
