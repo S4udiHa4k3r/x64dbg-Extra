@@ -1,0 +1,9 @@
+[Icon Theme]
+Name=Solarized Dark
+Comment=Solarized Dark icon theme (S4udiRoot)
+Directories=icons
+Inherits=Default
+
+[icons]
+Size=16
+Type=Scalable
