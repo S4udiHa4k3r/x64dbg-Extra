@@ -4,7 +4,7 @@
 
 # x64dbg Extra
 
-<sub>by **S4udiRoot** &amp; **S4udiHacker**</sub>
+<sub>by **S4udiRoot** &amp; **S4udiHa4k3r**</sub>
 
 **An extended build of the x64dbg debugger for Windows, adding a malware-analysis workbench, a step-by-step instruction explainer, and a full English / Arabic interface.**
 
@@ -151,7 +151,7 @@ See [docs/x64dbg-extra/ARCHITECTURE.md](docs/x64dbg-extra/ARCHITECTURE.md) for i
 
 ## Credits
 
-- **x64dbg Extra** by **S4udiRoot**, with **S4udiHacker**.
+- **x64dbg Extra** by **S4udiRoot**, with **S4udiHa4k3r**.
 - Based on [x64dbg](https://github.com/x64dbg/x64dbg) by Duncan Ogilvie (mrexodia) and the x64dbg contributors. The original README is kept in [docs/upstream/README.md](docs/upstream/README.md).
 - Debugger core: [TitanEngine Community Edition](https://github.com/x64dbg/TitanEngine). Disassembly: [Zydis](https://zydis.re). Assembly: [XEDParse](https://github.com/x64dbg/XEDParse) and [asmjit](https://github.com/asmjit). Import reconstruction: [Scylla](https://github.com/NtQuery/Scylla). JSON: [Jansson](https://www.digip.org/jansson). Compression: [lz4](https://github.com/lz4/lz4).
 - Instruction reference data: `bin/mnemdb.json` from the upstream project.
