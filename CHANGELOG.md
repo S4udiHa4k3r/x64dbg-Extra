@@ -2,6 +2,16 @@
 
 All changes are relative to the upstream [x64dbg](https://github.com/x64dbg/x64dbg) snapshot this project is based on.
 
+## x64dbg Extra 1.0.1
+
+### Fixed
+
+- Crash on startup: the Registers panel no longer queries the debugger before it has finished initializing.
+
+### Changed
+
+- New logo and application icon.
+
 ## x64dbg Extra 1.0
 
 By **S4udiRoot**, with **S4udiHacker**.

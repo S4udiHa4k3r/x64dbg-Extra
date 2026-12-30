@@ -205,6 +205,17 @@ void CPURegistersView::debugStateChangedSlot(DBGSTATE state)
 
 void CPURegistersView::updateRegistersSlot()
 {
+    // DbgGetRegDumpEx returns a zeroed dump when the debugger is inactive.
+    // Painting it would query the debugger before DbgInit has finished.
+    if(!DbgIsDebugging())
+    {
+        isActive = false;
+        mSelected = UNKNOWN;
+        mRegisterUpdates.clear();
+        reload();
+        return;
+    }
+
     // read registers
     REGDUMP_AVX512 z;
     if(DbgGetRegDumpEx(&z, sizeof(z)))
