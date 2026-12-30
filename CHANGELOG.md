@@ -7,6 +7,7 @@ All changes are relative to the upstream [x64dbg](https://github.com/x64dbg/x64d
 ### Fixed
 
 - Crash on startup: the Registers panel no longer queries the debugger before it has finished initializing.
+- The Arabic interface always uses the project's own full translation.
 
 ### Changed
 

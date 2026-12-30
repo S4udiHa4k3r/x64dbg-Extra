@@ -94,6 +94,8 @@ file(COPY "${ROOT_DIR}/bin/winconstants.txt" DESTINATION "${RELEASE_MAIN_DIR}")
 
 # Copy translations
 file(GLOB TRANSLATION_FILES "${ROOT_DIR}/bin/translations/*.qm")
+# The upstream ar_SA translation would take precedence over x64dbg_ar.qm and hide the Arabic names of the added features
+list(REMOVE_ITEM TRANSLATION_FILES "${ROOT_DIR}/bin/translations/x64dbg_ar_SA.qm")
 file(COPY ${TRANSLATION_FILES} DESTINATION "${RELEASE_MAIN_DIR}/translations")
 
 # Copy x32 files
