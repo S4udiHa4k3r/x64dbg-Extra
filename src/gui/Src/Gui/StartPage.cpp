@@ -100,7 +100,7 @@ ExtraStartPage::ExtraStartPage(QWidget* host, std::function<QStringList()> recen
     logo->setObjectName(QStringLiteral("Logo"));
     logo->setAlignment(readingEdge());
     titleBox->addWidget(logo);
-    auto* subtitle = new QLabel(xtr(QStringLiteral("مصحح • تحليل برمجيات خبيثة • شرح عربي — by S4udiRoot & S4udiHacker")), content);
+    auto* subtitle = new QLabel(xtr(QStringLiteral("مصحح • تحليل برمجيات خبيثة • شرح عربي — by S4udiRoot & S4udiHa4k3r")), content);
     subtitle->setObjectName(QStringLiteral("Subtitle"));
     subtitle->setAlignment(readingEdge());
     titleBox->addWidget(subtitle);

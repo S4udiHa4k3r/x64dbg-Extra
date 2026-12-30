@@ -690,7 +690,7 @@ QString BeginnerGuideView::buildWelcomeHtml(const QString & notice) const
                     "<h1>دليل المبتدئين في لغة التجميع</h1>"
                     "<p>هذه الصفحة تشرح لك — خطوة بخطوة وبالعربية — ماذا تفعل كل تعليمة يرسمها x64dbg، "
                     "وما معنى القيم والأعلام والمكدس أمامك.</p>"
-                    "<p class=\"credit\">إضافة Beginner Guide من تصميم وتطوير S4udiRoot بمشاركة S4udiHacker</p>"
+                    "<p class=\"credit\">إضافة Beginner Guide من تصميم وتطوير S4udiRoot بمشاركة S4udiHa4k3r</p>"
                     "</td></tr></table>"));
 
     if(!notice.isEmpty())
@@ -750,7 +750,7 @@ QString BeginnerGuideView::buildWelcomeHtml(const QString & notice) const
 
     html += xtr(QStringLiteral(
                     "<div class=\"card muted\">"
-                    "<p>هذه الميزة جزء من تعديلات <b>S4udiRoot</b> و<b>S4udiHacker</b> على مشروع x64dbg مفتوح المصدر. "
+                    "<p>هذه الميزة جزء من تعديلات <b>S4udiRoot</b> و<b>S4udiHa4k3r</b> على مشروع x64dbg مفتوح المصدر. "
                     "الشرح العربي من إعداد S4udiRoot، بينما المراجع التقنية مأخوذة من ملفات المشروع الأصلية.</p>"
                     "</div>"));
 
@@ -2841,7 +2841,7 @@ ul, ol { margin: 4px 0 4px 0; padding-right: 22px; }
 <tr><td class="hero">
 <h1>تعلّم أساسيات لغة التجميع من الصفر</h1>
 <p>صفحة تعليمية كاملة للمبتدئ: المسجلات، الأعلام، المكدس، قراءة التعليمات، وفهم البرامج داخل x64dbg.</p>
-<p class="credit">إعداد وتصميم: S4udiRoot &middot; بمشاركة S4udiHacker</p>
+<p class="credit">إعداد وتصميم: S4udiRoot &middot; بمشاركة S4udiHa4k3r</p>
 </td></tr></table>
 
 <div class="card">

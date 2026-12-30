@@ -22,12 +22,15 @@ AboutDialog::AboutDialog(UpdateChecker* updateChecker, QWidget* parent) :
     ui->lblAbout->setText(QStringLiteral(
                               "<span style=\"font-size:16pt; font-weight:bold; color:#7c4dff;\">x64dbg</span>"
                               "<span style=\"font-size:16pt; font-weight:bold; color:#00d4ff;\"> Extra</span><br>"
-                              "<span style=\"color:#5a6478;\">Debugger &amp; malware analysis edition by "
-                              "<b style=\"color:#7c4dff;\">S4udiRoot</b></span><br>"
-                              "<span style=\"color:#5a6478;\">with <b style=\"color:#00d4ff;\">S4udiHacker</b></span><br><br>"
                               "Beginner Guide &middot; Malware Analyzer &middot; Behavior &amp; Anti-Analysis &middot; English / Arabic &middot; 17 themes<br><br>"
-                              "<span style=\"color:#5a6478;\">Based on x64dbg &mdash; an open-source x64/x32 debugger for Windows "
-                              "by the x64dbg contributors (GPLv3).</span>"));
+                              "<b>All Extra modifications and fixes by:</b><br>"
+                              "<a href=\"https://www.1337te4m.online\">www.1337te4m.online</a><br>"
+                              "Powered by: <b style=\"color:#ff5555;\">INSPECT TEAM</b><br>"
+                              "Modded by: <b style=\"color:#7c4dff;\">S4udiRoot</b>, <b style=\"color:#00d4ff;\">S4udiHa4k3r</b><br><br>"
+                              "Based on <a href=\"https://x64dbg.com\">x64dbg</a>, copyright &copy; the x64dbg contributors.<br>"
+                              "Free software under the GNU GPL v3, without any warranty. See LICENSE.txt."));
+    ui->lblAbout->setTextInteractionFlags(Qt::TextBrowserInteraction);
+    ui->lblAbout->setOpenExternalLinks(true);
 }
 
 AboutDialog::~AboutDialog()

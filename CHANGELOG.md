@@ -12,10 +12,11 @@ All changes are relative to the upstream [x64dbg](https://github.com/x64dbg/x64d
 ### Changed
 
 - New logo and application icon.
+- The About dialog lists the modding team and the x64dbg copyright.
 
 ## x64dbg Extra 1.0
 
-By **S4udiRoot**, with **S4udiHacker**.
+By **S4udiRoot**, with **S4udiHa4k3r**.
 
 ### Added
 

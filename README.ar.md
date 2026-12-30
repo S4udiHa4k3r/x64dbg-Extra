@@ -4,7 +4,7 @@
 
 # x64dbg Extra
 
-<sub>تطوير **S4udiRoot** بمشاركة **S4udiHacker**</sub>
+<sub>تطوير **S4udiRoot** بمشاركة **S4udiHa4k3r**</sub>
 
 **نسخة موسّعة من مصحح x64dbg لنظام Windows، تضيف منصة لتحليل البرمجيات الخبيثة، وشرحًا تفصيليًا للتعليمات خطوة بخطوة، وواجهة كاملة باللغتين العربية والإنجليزية.**
 
@@ -186,7 +186,9 @@ cmake --build build64 --config Release --parallel
 
 ## الشكر والنسب
 
-- **x64dbg Extra** من تطوير **S4udiRoot** بمشاركة **S4udiHacker**.
+<img src="docs/x64dbg-extra/screenshots/about-en.png" width="380" alt="About x64dbg Extra"/>
+
+- جميع تعديلات Extra وتصحيحاتها بواسطة [www.1337te4m.online](https://www.1337te4m.online). Powered by **INSPECT TEAM**. تعديل **S4udiRoot** و**S4udiHa4k3r**.
 - مبني على [x64dbg](https://github.com/x64dbg/x64dbg) من تطوير Duncan Ogilvie (mrexodia) والمساهمين في المشروع. ملف README الأصلي محفوظ في [docs/upstream/README.md](docs/upstream/README.md).
 - الشعار: معدّل من أيقونة x64dbg الأصلية من تصميم [VisualPharm](https://www.visualpharm.com).
 - المكتبات المستخدمة:

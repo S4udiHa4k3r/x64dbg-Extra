@@ -171,7 +171,9 @@ See [docs/x64dbg-extra/ARCHITECTURE.md](docs/x64dbg-extra/ARCHITECTURE.md) for i
 
 ## Credits
 
-- **x64dbg Extra** by **S4udiRoot**, with **S4udiHa4k3r**.
+<img src="docs/x64dbg-extra/screenshots/about-en.png" width="380" alt="About x64dbg Extra"/>
+
+- All Extra modifications and fixes by [www.1337te4m.online](https://www.1337te4m.online). Powered by **INSPECT TEAM**. Modded by **S4udiRoot**, **S4udiHa4k3r**.
 - Based on [x64dbg](https://github.com/x64dbg/x64dbg) by Duncan Ogilvie (mrexodia) and the x64dbg contributors. The original README is kept in [docs/upstream/README.md](docs/upstream/README.md).
 - Debugger core: [TitanEngine Community Edition](https://github.com/x64dbg/TitanEngine). Disassembly: [Zydis](https://zydis.re). Assembly: [XEDParse](https://github.com/x64dbg/XEDParse) and [asmjit](https://github.com/asmjit). Import reconstruction: [Scylla](https://github.com/NtQuery/Scylla). JSON: [Jansson](https://www.digip.org/jansson). Compression: [lz4](https://github.com/lz4/lz4).
 - Logo: adapted from the x64dbg bug icon by [VisualPharm](https://www.visualpharm.com).
