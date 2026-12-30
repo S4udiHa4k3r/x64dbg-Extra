@@ -21,7 +21,7 @@ mkdir -p "$APPDIR/usr/share/icons/hicolor/256x256/apps"
 cp "$BUILD_DIR/debugger" "$APPDIR/usr/bin/"
 
 # Copy the icon
-cp "$REPO_ROOT/src/bug_black_outline.png" "$APPDIR/usr/share/icons/hicolor/256x256/apps/x64dbg.png"
+cp "$REPO_ROOT/branding/x64dbg-extra-icon-256.png" "$APPDIR/usr/share/icons/hicolor/256x256/apps/x64dbg.png"
 
 # Create .desktop file
 cat > "$APPDIR/usr/share/applications/x64dbg.desktop" << 'EOF'

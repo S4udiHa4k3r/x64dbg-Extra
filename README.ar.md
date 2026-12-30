@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="branding/x64dbg-extra-icon-256.png" width="128" alt="x64dbg Extra"/>
+<img src="branding/x64dbg-extra-banner.png" width="100%" alt="x64dbg Extra"/>
 
 # x64dbg Extra
 
@@ -168,6 +168,7 @@ cmake --build build64 --config Release --parallel
 
 - **x64dbg Extra** من تطوير **S4udiRoot** بمشاركة **S4udiHacker**.
 - مبني على [x64dbg](https://github.com/x64dbg/x64dbg) من تطوير Duncan Ogilvie (mrexodia) والمساهمين في المشروع. ملف README الأصلي محفوظ في [docs/upstream/README.md](docs/upstream/README.md).
+- الشعار: معدّل من أيقونة x64dbg الأصلية من تصميم [VisualPharm](https://www.visualpharm.com).
 - المكتبات المستخدمة:
   - نواة التصحيح: [TitanEngine Community Edition](https://github.com/x64dbg/TitanEngine)
   - التفكيك: [Zydis](https://zydis.re)

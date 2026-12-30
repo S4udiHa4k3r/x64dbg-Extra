@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="branding/x64dbg-extra-icon-256.png" width="128" alt="x64dbg Extra"/>
+<img src="branding/x64dbg-extra-banner.png" width="100%" alt="x64dbg Extra"/>
 
 # x64dbg Extra
 
@@ -154,6 +154,7 @@ See [docs/x64dbg-extra/ARCHITECTURE.md](docs/x64dbg-extra/ARCHITECTURE.md) for i
 - **x64dbg Extra** by **S4udiRoot**, with **S4udiHa4k3r**.
 - Based on [x64dbg](https://github.com/x64dbg/x64dbg) by Duncan Ogilvie (mrexodia) and the x64dbg contributors. The original README is kept in [docs/upstream/README.md](docs/upstream/README.md).
 - Debugger core: [TitanEngine Community Edition](https://github.com/x64dbg/TitanEngine). Disassembly: [Zydis](https://zydis.re). Assembly: [XEDParse](https://github.com/x64dbg/XEDParse) and [asmjit](https://github.com/asmjit). Import reconstruction: [Scylla](https://github.com/NtQuery/Scylla). JSON: [Jansson](https://www.digip.org/jansson). Compression: [lz4](https://github.com/lz4/lz4).
+- Logo: adapted from the x64dbg bug icon by [VisualPharm](https://www.visualpharm.com).
 - Instruction reference data: `bin/mnemdb.json` from the upstream project.
 
 ## License
