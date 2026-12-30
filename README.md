@@ -47,6 +47,26 @@ x64dbg Extra is built on the source code of [x64dbg](https://github.com/x64dbg/x
 
 </details>
 
+## Reversing walkthrough
+
+A small demo program ([crackme.c](docs/x64dbg-extra/demo/crackme.c)) checks a password that is stored XOR-encoded. It is started with the wrong password, `letmein123`.
+
+**1. Stop at the comparison.** `RBX` holds the typed password, and `CL` holds the character the program expects: `x`.
+
+![Breakpoint on the comparison](docs/x64dbg-extra/screenshots/reversing-1-breakpoint-en.png)
+
+**2. Read the logic in the graph.** The loop decrypts one byte with the key `0x5A + i`, compares it, and leaves at the first wrong character.
+
+![Graph of check_password](docs/x64dbg-extra/screenshots/reversing-2-graph-en.png)
+
+**3. Ask the Beginner Guide.** It explains the selected instruction with the live values of its operands.
+
+![Beginner Guide explaining cmp](docs/x64dbg-extra/screenshots/reversing-3-explain-en.png)
+
+**4. Recover the password.** A conditional breakpoint copies each expected character over the typed one and logs the result, until `x64dbgRE!!` is accepted.
+
+![Password recovered in the log](docs/x64dbg-extra/screenshots/reversing-4-password-en.png)
+
 ## Features
 
 ### Malware Analyzer

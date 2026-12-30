@@ -54,6 +54,26 @@
 
 <div dir="rtl">
 
+## مثال عملي: هندسة عكسية خطوة بخطوة
+
+برنامج تجريبي صغير ([crackme.c](docs/x64dbg-extra/demo/crackme.c)) يتحقق من كلمة مرور مخزّنة بتشفير XOR. شُغّل هنا بكلمة مرور خاطئة: `letmein123`.
+
+**1. التوقف عند المقارنة.** يحمل `RBX` كلمة المرور المكتوبة، ويحمل `CL` الحرف الذي يتوقعه البرنامج: `x`.
+
+![نقطة توقف عند المقارنة](docs/x64dbg-extra/screenshots/reversing-1-breakpoint-en.png)
+
+**2. قراءة المنطق من المخطط.** تفك الحلقة تشفير بايت واحد بالمفتاح `0x5A + i`، ثم تقارنه، وتخرج عند أول حرف خاطئ.
+
+![مخطط الدالة check_password](docs/x64dbg-extra/screenshots/reversing-2-graph-en.png)
+
+**3. دليل المبتدئين.** يشرح التعليمة المحددة مع القيم الحية لمعاملاتها.
+
+![دليل المبتدئين يشرح cmp](docs/x64dbg-extra/screenshots/reversing-3-explain-en.png)
+
+**4. استخراج كلمة المرور.** تنسخ نقطة توقف شرطية كل حرف متوقع فوق الحرف المكتوب وتسجّل النتيجة، حتى تُقبل `x64dbgRE!!`.
+
+![كلمة المرور في السجل](docs/x64dbg-extra/screenshots/reversing-4-password-en.png)
+
 ## المزايا
 
 ### Malware Analyzer
